@@ -13,7 +13,7 @@ rejects**, then waits for that review, like a pull request for documents.
 ## What's inside
 
 - **The reph connector** (remote MCP server at https://api.reph.dev/mcp):
-  41 tools to list, search, read, create, suggest, comment, lint, add
+  35 tools to list, search, read, create, suggest, comment, lint, add
   charts and diagrams, ask your docs, draft a book, write a "What shipped"
   newsletter issue and request review. You sign in to reph and choose
   the access level (read, suggest or edit) the first time you connect.
