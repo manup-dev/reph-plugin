@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reph": {
+      "type": "http",
+      "url": "https://api.reph.dev/mcp"
+    }
+  }
+}

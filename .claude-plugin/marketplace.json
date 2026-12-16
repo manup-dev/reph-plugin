@@ -1,0 +1,15 @@
+{
+  "name": "reph",
+  "description": "The reph plugin: collaborative markdown docs with a review loop for agents.",
+  "owner": {
+    "name": "reph",
+    "url": "https://reph.dev"
+  },
+  "plugins": [
+    {
+      "name": "reph",
+      "source": ".",
+      "description": "Search, read, draft and review your team's reph docs. Edits land as suggestions a person accepts or rejects."
+    }
+  ]
+}

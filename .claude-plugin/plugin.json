@@ -1,0 +1,19 @@
+{
+  "name": "reph",
+  "displayName": "reph",
+  "version": "1.5.0",
+  "description": "Work in your team's reph markdown docs: search and read them, answer questions with citations, draft new docs, and propose edits as suggestions a person accepts or rejects, then wait for their review.",
+  "author": {
+    "name": "reph",
+    "url": "https://reph.dev"
+  },
+  "homepage": "https://reph.dev/docs#mcp",
+  "repository": "https://github.com/manup-dev/reph-plugin",
+  "license": "MIT",
+  "keywords": ["markdown", "documents", "collaboration", "review", "suggestions", "knowledge base", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://reph.dev/docs#mcp",
+  "supportUrl": "https://reph.dev/legal#support",
+  "privacyPolicyUrl": "https://reph.dev/legal#privacy",
+  "termsOfServiceUrl": "https://reph.dev/legal#terms"
+}
