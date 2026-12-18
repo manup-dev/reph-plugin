@@ -43,12 +43,8 @@ rejects**, then waits for that review, like a pull request for documents.
 Plugins, Add, Upload plugin. Then open the plugin's Connectors tab, connect
 reph and sign in.
 
-**Claude Code:**
-
-```
-/plugin marketplace add manup-dev/reph-plugin
-/plugin install reph@reph
-```
+**Claude Code:** run `/plugin marketplace add manup-dev/reph-plugin`, then
+`/plugin install reph@reph`.
 
 The first reph tool call opens a browser to sign in. `/mcp` shows the connection state.
 

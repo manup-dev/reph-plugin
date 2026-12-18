@@ -1,7 +1,7 @@
 {
   "name": "reph",
   "displayName": "reph",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Work in your team's reph markdown docs: search and read them, answer questions with citations, draft new docs, and propose edits as suggestions a person accepts or rejects, then wait for their review.",
   "author": {
     "name": "reph",

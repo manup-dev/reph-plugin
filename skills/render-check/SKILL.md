@@ -5,7 +5,7 @@ description: Check and fix how a reph document renders, and add charts and diagr
 
 # Keep a reph doc renderable
 
-reph renders markdown with extras (```markplot charts, kpi and chart blocks,
+reph renders markdown with extras (`markplot` charts, kpi and chart blocks,
 mermaid, Excalidraw canvases, a small HTML allowlist). Text that reads fine can still render
 wrong. `lint_doc` finds those problems without a browser.
 
@@ -37,7 +37,7 @@ skips review (see the draft-and-review skill).
 
 ## Common fixes
 
-- **A ```diagram fence with no canvas.** Typing that fence never creates a
+- **A `diagram` fence with no canvas.** Typing that fence never creates a
   drawing. Propose replacing it with a mermaid block, or use `insert_diagram`
   (see below for when).
 - **Mermaid.** The check is a syntax check, not a full parse. Keep diagrams
@@ -52,7 +52,7 @@ skips review (see the draft-and-review skill).
   and `h1` to `h6` (`align` on div, p and headings). Never `style`, `class`,
   `id` or `on…` attributes. `<span>`, `<iframe>` and `<script>` are dropped
   with their text kept. Use markdown instead where you can.
-- **A ```markplot chart with problems** (kind `chart`). Each message gives
+- **A `markplot` chart with problems** (kind `chart`). Each message gives
   the line, column and a code, and names the nearest column when one is
   misspelt. Fix the block with what `get_chart_grammar` allows; never change
   the numbers to make a problem go away.
@@ -65,7 +65,8 @@ skips review (see the draft-and-review skill).
 ## Draw a chart
 
 For numbers the user gives you or that are already in the doc, write a
-```markplot block. The data rows sit inside the block, so it needs no dataset.
+code fence whose language is `markplot`. The data rows sit inside the
+block, so it needs no dataset.
 
 1. Call `get_chart_grammar` once and use only what it lists. Do not guess the
    format from memory.
@@ -80,7 +81,7 @@ For numbers the user gives you or that are already in the doc, write a
    `chart` until there are none. Then put it in with `suggest_edit` (with a
    `note`), or `create_doc` for a new doc.
 
-A ```chart or kpi block instead binds to a dataset set up in the reph app
+A `chart` or `kpi` block instead binds to a dataset set up in the reph app
 (`source: <dataset>.<column>`). Use one only when the doc already does, or the
 user names the dataset.
 

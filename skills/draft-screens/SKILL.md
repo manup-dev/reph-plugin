@@ -5,7 +5,7 @@ description: Draw UI screens, mockups, wireframes or a user flow inside a reph d
 
 # Draw screens in a reph doc
 
-reph draws a ```wiremark fence (alias ```screens) as a set of
+reph draws a code fence whose language is `wiremark` (or `screens`) as a set of
 wireframes: one picture per screen, with links between them. The format is
 small and strict, so read it first instead of guessing.
 
@@ -21,7 +21,7 @@ instead of doing it.
 
 1. Call `get_screens_grammar` once. It returns the grammar, every component and
    attribute, an example and the limits. Use only what it lists.
-2. Write one ```wiremark block with the screens the user asked for. Give each
+2. Write one `wiremark` block with the screens the user asked for. Give each
    screen an id and a short title, link screens with `-> screenId`, and keep
    labels short and real (use the user's own wording for buttons and fields).
 3. Run `lint_doc` on the block as `markdown` (a pending suggestion is not in

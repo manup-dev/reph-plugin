@@ -134,7 +134,7 @@ newsletter issue. Use this only when the user asks for one.
 
 Nothing is published or emailed: a person reviews the issue, publishes it and
 sends it in reph. If the repository cannot be reached, the user adds a git
-credential for github.com under Workspace, Members in reph; if GitHub is
+credential for GitHub under Workspace, Members in reph; if GitHub is
 rate limiting, wait the time the refusal gives and try once more.
 
 ## When something is refused

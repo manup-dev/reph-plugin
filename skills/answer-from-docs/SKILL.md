@@ -43,8 +43,8 @@ The reply has `answer`, `citations` (each with `n`, `docId`, `title`,
 ## Answer the user
 
 - Give the answer in your own words, short, with the citation numbers it rests
-  on, and list each cited doc by title and heading. On reph.dev a doc opens at
-  `https://reph.dev/?doc=<docId>`.
+  on, and list each cited doc by title and heading. When a tool result gives
+  a link for the doc, include that link.
 - Quote only what a citation's `quote` says. Do not add facts the citations
   do not support; if you add general knowledge, label it as not from their
   docs.
