@@ -17,7 +17,7 @@ rejects**, then waits for that review, like a pull request for documents.
   charts and diagrams, ask your docs, draft a book, write a "What shipped"
   newsletter issue and request review. You sign in to reph and choose
   the access level (read, suggest or edit) the first time you connect.
-- **Seven skills** that tell Claude when and how to use those tools:
+- **Nine skills** that tell Claude when and how to use those tools:
   - `draft-and-review`: write or change a doc, draft a book chapter by
     chapter, or turn what a GitHub repository shipped into a "What shipped"
     newsletter issue; request review, wait for the reviewer and act on their
@@ -35,6 +35,10 @@ rejects**, then waits for that review, like a pull request for documents.
     block, reading the format with `get_screens_grammar`.
   - `edit-my-selection`: act on the text the person has open and selected (or
     their cursor) in reph right now, without them pasting it in.
+  - `build-from-spec`: build a feature from a product spec in reph, one numbered
+    requirement at a time, and record what shipped back in the doc.
+  - `check-the-release`: compare real numbers per version with the target the
+    spec set, and draft the results and options for a decision.
 
 ## Install
 
@@ -58,6 +62,8 @@ You need a reph account (free at https://reph.dev).
 - "Rewrite the Q3 plan for the board."
 - "Check the onboarding doc renders, and add a diagram of the signup flow."
 - "Add a bar chart of signups by month to the Q3 plan, from the table in it."
+- "Build R1 to R3 from the shift swap spec in reph."
+- "Did shift swaps hit the target? Here are the weekly numbers for 4.1 and 4.2."
 - "Write this week's What shipped issue for acme/app in reph."
 
 ## Data
